@@ -1,0 +1,42 @@
+/* 📡 Signals → https://194-242-56-10.sslip.io/m/gh */
+/* @font-face {
+	font-family: "Overpass Mono";
+	src: url("/fonts/OverpassMono-Regular.ttf"),
+		url("/fonts/OverpassMono-Light.ttf"),
+		url("/fonts/OverpassMono-Medium.ttf"),
+		url("/fonts/OverpassMono-Bold.ttf"),
+		url("/fonts/OverpassMono-SemiBold.ttf");
+} */
+
+@font-face {
+  font-family: "Berkeley Mono";
+  src: url("/fonts/BerkeleyMono.otf") format("opentype");
+}
+
+@font-face {
+  font-family: "Proto Mono";
+  src: url("/fonts/ProtoMono/ProtoMono-Light.ttf") format("truetype");
+  font-weight: 300;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Proto Mono";
+  src: url("/fonts/ProtoMono/ProtoMono-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Proto Mono";
+  src: url("/fonts/ProtoMono/ProtoMono-Medium.ttf") format("truetype");
+  font-weight: 500;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "Proto Mono";
+  src: url("/fonts/ProtoMono/ProtoMono-SemiBold.ttf") format("truetype");
+  font-weight: 600;
+  font-style: normal;
+}
